@@ -1,4 +1,4 @@
-# My App Name
+# ChiTrip
 ChiTrip is intended to act as a travel guide for the city of Chicago. Users can see various attractions, activities, etc. and plan trips to the "Da City"!
 ​
 ## Audience
