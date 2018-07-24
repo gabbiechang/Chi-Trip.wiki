@@ -10,16 +10,23 @@ A user opens the app when they are unfamiliar with all of Chicago's unique landm
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
+- Create classes to parse JSON data from the CityGrid API
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+​- MVC is explore page
+- View for each individual attraction/activity
+- If time, map vc
+
 ## Controllers
 [What controllers will we need? What will they do?]
+- Controllers to connect everything
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
-​
+- CityGrid API
+- ​CocoaPods
+
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
@@ -41,3 +48,4 @@ A user opens the app when they are unfamiliar with all of Chicago's unique landm
 - Clean up UI
 - Add animation
 - Last minute touches
+- Celebrate with deep dish pizza🍕🍕🍕!!!!!!!!!
